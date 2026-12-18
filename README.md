@@ -54,7 +54,6 @@
 | :--- | :--- | :--- |
 | **Jadwalni** | A clean, responsive scheduling and organization web application. | Web App |
 | **Tray** | Custom web platform focused on smooth UX and modern UI design. | Website |
-| **Portfolio Website** | Dark-themed personal portfolio built with WordPress/Elementor and exported to Static HTML. | Personal Portfolio |
 
 ---
 
