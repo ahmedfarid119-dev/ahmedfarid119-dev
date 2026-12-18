@@ -48,23 +48,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Type |
-| :--- | :--- | :--- |
-| **Jadwalni** | A clean, responsive scheduling and organization web application. | Web App |
-| **Tray** | Custom web platform focused on smooth UX and modern UI design. | Website |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=ahmedfarid119-dev&show_icons=true&theme=tokyonight&bg_color=0E1726&border_color=1E293B&title_color=3B82F6&icon_color=38BDF8&text_color=CBD5E1&hide_border=false" alt="Ahmed's GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedfarid119-dev&layout=compact&theme=tokyonight&bg_color=0E1726&border_color=1E293B&title_color=3B82F6&text_color=CBD5E1&hide_border=false" alt="Top Languages" />
-</div>
-
----
 
 <div align="center">
   <sub>Open to freelance projects & collaborations — feel free to reach out! 🚀</sub>
